@@ -1,6 +1,6 @@
 # bansos-auto-gateway
 
-Надстройка над `bansos-router` (v0.6.3+): выдаёт виртуальные модели `auto` и `vision`, которые автоматически пингуют подходящие модели bansos и выбирают лучшую по пингу.
+Надстройка над `bansos-router` (v0.6.4+): выдаёт виртуальные модели `auto` и `vision`, которые автоматически пингуют подходящие модели bansos и выбирают лучшую по пингу.
 
 ## Запуск
 
@@ -31,7 +31,7 @@ npm start
 2. `ovh/Qwen2.5-VL-72B-Instruct`
 3. `ovh/Qwen3.8-27B`
 4. `ovh/Qwen3.6-27B`
-5. `dots-studio/dots-3-note-preview:free`
+5. `recursive/flint-v1.0:free`
 
 **Tier 3 (если Tier 2 недоступен):**
 1. `ovh/Mistral-Small-3.2-24B-Instruct-2506`
@@ -50,11 +50,10 @@ npm start
 
 **Tier 2:**
 1. `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`
-2. `dots-studio/dots-3-note-preview:free`
-3. `ovh/Qwen3.5-397B-A17B`
-4. `ovh/Qwen3.8-27B`
-5. `ovh/Qwen3.6-27B`
-6. `ovh/Qwen3.5-9B`
+2. `ovh/Qwen3.5-397B-A17B`
+3. `ovh/Qwen3.8-27B`
+4. `ovh/Qwen3.6-27B`
+5. `ovh/Qwen3.5-9B`
 
 **Tier 3:**
 1. `ovh/Qwen2.5-VL-72B-Instruct`

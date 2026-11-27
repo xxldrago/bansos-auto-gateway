@@ -17,7 +17,7 @@ const PREFERRED_TIERS = [
     "ovh/Qwen2.5-VL-72B-Instruct",
     "ovh/Qwen3.8-27B",
     "ovh/Qwen3.6-27B",
-    "dots-studio/dots-3-note-preview:free",
+    "recursive/flint-v1.0:free",
   ],
   [
     "ovh/Mistral-Small-3.2-24B-Instruct-2506",
@@ -39,7 +39,6 @@ const VISION_TIERS = [
   ],
   [
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "dots-studio/dots-3-note-preview:free",
     "ovh/Qwen3.5-397B-A17B",
     "ovh/Qwen3.8-27B",
     "ovh/Qwen3.6-27B",
