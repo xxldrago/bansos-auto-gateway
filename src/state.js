@@ -13,14 +13,14 @@ const PREFERRED_TIERS = [
     "ovh/gpt-oss-120b",
   ],
   [
-    "ovh/Meta-Llama-3_3-70B-Instruct",
-    "ovh/Qwen2.5-VL-72B-Instruct",
+    // ovh models added to the bansos-router v0.6.5 seed (reasoning + ctx >= 200k)
+    "ovh/DeepSeek-V4.1-Flash-1017",
     "ovh/Qwen3.8-27B",
     "ovh/Qwen3.6-27B",
-    "recursive/flint-v1.0:free",
+    "ovh/nemotron3-nano-30b",
+    "recursive/flint-v1.1:free",
   ],
   [
-    "ovh/Mistral-Small-3.2-24B-Instruct-2506",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
     "nvidia/nemotron-3.5-lightning:free",
     "ovh/gpt-oss-20b",
@@ -42,10 +42,10 @@ const VISION_TIERS = [
     "ovh/Qwen3.5-397B-A17B",
     "ovh/Qwen3.8-27B",
     "ovh/Qwen3.6-27B",
+    "ovh/qwen3.6-35b-a3b",
     "ovh/Qwen3.5-9B",
   ],
   [
-    "ovh/Qwen2.5-VL-72B-Instruct",
     "openrouter/free",
   ],
 ];
